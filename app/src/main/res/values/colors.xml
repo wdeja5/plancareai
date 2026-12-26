@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pc_bg_top">#0E1A16</color>
+    <color name="pc_bg_bottom">#173628</color>
+    <color name="pc_surface">#F7FBF5</color>
+    <color name="pc_surface_soft">#EAF4EA</color>
+    <color name="pc_green">#1F7A4D</color>
+    <color name="pc_green_dark">#0F5132</color>
+    <color name="pc_green_light">#74D69B</color>
+    <color name="pc_gold">#E2B84B</color>
+    <color name="pc_ink">#14211B</color>
+    <color name="pc_muted">#66786C</color>
+    <color name="pc_line">#D7E7D9</color>
+</resources>

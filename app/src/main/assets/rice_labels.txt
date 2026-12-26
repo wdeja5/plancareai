@@ -1,0 +1,3 @@
+Bacteria_Leaf_Blight
+Brown_Spot
+Leaf_smut
