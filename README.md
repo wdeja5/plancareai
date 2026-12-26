@@ -2,6 +2,8 @@
 
 Yaprak fotoğrafından bitki hastalığı tahmini yapan Android uygulaması. Yapay zekâ modelleri telefonun içinde çalışır, internet gerekmez.
 
+> 🚧 **Geliştirme sürüyor.** Uygulama çalışıyor, ancak modellerin doğruluk oranı şu an çok düşük. Yeni veri setleri eklenecek ve modeller yeniden eğitilecek. Sonuçlar gerçek teşhis yerine geçmez.
+
 | Fotoğraf seçimi | Sonuç |
 |---|---|
 | <img src="docs/images/ana-ekran.png" width="280"> | <img src="docs/images/sonuc.png" width="280"> |
@@ -57,7 +59,13 @@ APK `app/build/outputs/apk/debug/` klasörüne çıkar.
 - Arpa modeli çok küçük bir veriyle eğitildi.
 - 16 KB bellek sayfası kullanan yeni Android sürümlerinde açılışta uyumluluk uyarısı çıkar. Uygulama yine çalışır.
 
-Sıradaki işler: modelleri tüm veriyle eğitmek, düşük güvende "emin değilim" demek ve TensorFlow Lite sürümünü yenilemek.
+## Sıradaki işler
+
+1. Yeni veri setleri eklemek
+2. Modelleri tüm veriyle ve daha uzun süre eğitmek
+3. Doğruluğu ayrı bir test verisiyle ölçüp burada yayımlamak
+4. Düşük güvende "emin değilim" demek
+5. TensorFlow Lite sürümünü yenilemek
 
 ## Kaynak hakkında not
 
@@ -65,4 +73,4 @@ Sıradaki işler: modelleri tüm veriyle eğitmek, düşük güvende "emin deği
 
 ---
 
-**English summary:** An offline Android app that estimates plant diseases from leaf photos for six crops, using on-device YOLOv8n models with TensorFlow Lite. The models are quick prototypes trained for one epoch, so results are estimates only.
+**English summary:** An offline Android app that estimates plant diseases from leaf photos for six crops, using on-device YOLOv8n models with TensorFlow Lite. **Work in progress:** the app runs, but the models are quick prototypes trained for one epoch and their accuracy is currently very low. More datasets will be added and the models retrained. Results are not a diagnosis.
